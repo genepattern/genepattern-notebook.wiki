@@ -39,9 +39,9 @@ This prevents it from generating page breaks but instead giving one continuously
 
 1. Upload the edited preview image to datasets.genepattern.org under     
     
-    data/module_support_files/GPNB_Previews/<NOTEBOOK_ID>  
+    data/module_support_files/GPNB_Previews/**<NOTEBOOK_ID> ** 
 
-where <NOTEBOOK_ID> is the numeric ID of the notebook.  You can find this by doing a preview of the notebook from the public notebooks tab (it will show you the old preview at this point).  e.g. https://notebook.genepattern.org/services/sharing/notebooks/136/preview/
+where **<NOTEBOOK_ID>** is the numeric ID of the notebook.  You can find this by doing a preview of the notebook from the public notebooks tab (it will show you the old preview at this point).  e.g. https://notebook.genepattern.org/services/sharing/notebooks/136/preview/
 
 2. Create a preview.html file using this as a template.
  
@@ -53,16 +53,16 @@ where <NOTEBOOK_ID> is the numeric ID of the notebook.  You can find this by doi
 
 First make sure you can upload to the directory
     i. SSH into the GPNB head node.
-    ii. cd /home/thorin/repository/notebooks/<OWNER GPNB ID>/<NOTEBOOK_ID>
+    ii. cd /home/thorin/repository/notebooks/**<OWNER GPNB ID>**/**<NOTEBOOK_ID>**
     iii. chmod a+w preview.html
 
 Now copy up the new preview.html
 
-    scp preview.html <EC2 USER>@<GPNB_HEAD_NODE>:/home/thorin/repository/notebooks/<OWNER GPNB ID>/<NOTEBOOK_ID>/preview.html
+    scp preview.html **<EC2 USER>**@**<GPNB_HEAD_NODE>**:/home/thorin/repository/notebooks/**<OWNER GPNB ID>**/**<NOTEBOOK_ID>**/preview.html
 
 3. Test the new preview
 
- https://notebook.genepattern.org/services/sharing/notebooks/<NOTEBOOK_ID>/preview/
+ https://notebook.genepattern.org/services/sharing/notebooks/**<NOTEBOOK_ID>**/preview/
     
     
     
