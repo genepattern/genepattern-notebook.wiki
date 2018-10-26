@@ -35,7 +35,7 @@ This prevents it from generating page breaks but instead giving one continuously
 2. (Optional) When saving, you may downsample to a lower resolution (eg 100dpi) to make the image smaller and thus faster to load.  You may also consider saving as JPG instead.
 
 
-### Setting PDF as the preview 
+### Setting a full-page notebook image as the preview 
 
 1. Upload the edited preview image to datasets.genepattern.org under     
     
