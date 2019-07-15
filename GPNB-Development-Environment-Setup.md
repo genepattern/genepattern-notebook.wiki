@@ -13,6 +13,7 @@ So for example, to be able to work on the nbtools package (also from the GenePat
           -v $PWD:$PWD -w $PWD -it genepattern/genepattern-notebook:latest`
 
 or for this genepattern-notebook extension;
+
     `docker run --name gpnbdev -p 8888:8888 
           -v $PWD/genepattern-notebook/extension/genepattern/static:/opt/conda/share/jupyter/nbextensions/genepattern 
           -v $PWD/genepattern-notebook:/opt/conda/envs/python3.6/lib/python3.6/site-packages/genepattern
