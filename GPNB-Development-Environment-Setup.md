@@ -14,12 +14,13 @@ So for example, to be able to work on the nbtools package (also from the GenePat
 
 or for this genepattern-notebook extension;
 
-    `docker run --name gpnbdev -p 8888:8888 
-          -v $PWD/genepattern-notebook/extension/genepattern/static:/opt/conda/share/jupyter/nbextensions/genepattern 
-          -v $PWD/genepattern-notebook:/opt/conda/envs/python3.6/lib/python3.6/site-packages/genepattern
-          -v $PWD/genepattern-notebook:/opt/conda/envs/python3.7/lib/python3.7/site-packages/genepattern
-          -v $PWD:$PWD -w $PWD -it genepattern/genepattern-notebook:latest`
+`docker run --name gpnbdev -p 8888:8888  -v $PWD:$PWD -w $PWD
+     -v $PWD/genepattern-notebook/genepattern/static:/opt/conda/share/jupyter/nbextensions/genepattern   
+     -v $PWD/genepattern-notebook/genepattern:/opt/conda/envs/python3.6/lib/python3.6/site-packages/genepattern 
+     -v $PWD/genepattern-notebook/genepattern:/opt/conda/envs/python3.7/lib/python3.7/site-packages/genepattern 
+     -v $PWD/genepattern-notebook/genepattern/static:/opt/conda/lib/python3.6/site-packages/genepattern  
+    -it genepattern/genepattern-notebook:latest `
 
-
+And should you be editing both these packages you would need the superset of volume mounts to get both from the repos in your local directory
 
 
